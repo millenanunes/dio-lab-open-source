@@ -19,5 +19,4 @@
 <a href="mailto:millenanunes.dev@gmail.com" target="_blank"><img align="center" alt="Enviar e-mail" height="70" width="50" src="https://www.svgrepo.com/show/353812/google-gmail.svg" /></a>
 <a href="https://instagram.com/millenanunes.dev" target="_blank"><img align="center" alt="Instagram" height="46" width="50" src="https://www.svgrepo.com/show/452229/instagram-1.svg" /></a> 
 
-##   
-Obrigada por visitar o meu perfil! :star:
+##   Obrigada por visitar o meu perfil! :star:
